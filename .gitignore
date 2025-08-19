@@ -1,35 +1,13 @@
-cat > .gitignore <<'EOF'
-# macOS
 .DS_Store
-
-# IntelliJ IDEA / Android Studio
 .idea/
 *.iml
-
-# Gradle
 .gradle/
 build/
 **/build/
 out/
-
-# Логи
 *.log
-
-# Бинарники
 *.apk
-*.aab
-*.ipa
-apps/            # твоя папка с APK
-
-# Секреты / локальные настройки
+apps/
 local.properties
 *.jks
 *.keystore
-
-# Пример артефактов автотестов
-reports/
-screenshots/
-EOF
-
-git add .gitignore
-git commit -m "Add .gitignore (ignore APK, build, IDE, etc.)"
